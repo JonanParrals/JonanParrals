@@ -1,0 +1,183 @@
+1
+00:00:00,400 --> 00:00:00,780
+Hola,
+
+2
+00:00:00,780 --> 00:00:02,454
+soy Jonathan Parrales,
+
+3
+00:00:02,454 --> 00:00:06,943
+profesor de química y estudiante de Ingeniería de Sistemas.
+
+4
+00:00:06,943 --> 00:00:09,226
+Te presento Juegos de Química:
+
+5
+00:00:09,226 --> 00:00:15,085
+un portal web que creé para que mis alumnos de secundaria practiquen jugando,
+
+6
+00:00:15,085 --> 00:00:16,912
+de primero a quinto año.
+
+7
+00:00:18,112 --> 00:00:21,008
+El portal reúne juegos para cada grado,
+
+8
+00:00:21,008 --> 00:00:23,830
+con preguntas cronometradas y puntaje.
+
+9
+00:00:23,830 --> 00:00:27,395
+Tiene carreras y batallas multijugador en línea,
+
+10
+00:00:27,395 --> 00:00:33,040
+y un registro de notas para que el profesor revise el avance de sus alumnos.
+
+11
+00:00:34,240 --> 00:00:38,752
+El alumno entra al portal y elige su año de secundaria.
+
+12
+00:00:39,952 --> 00:00:43,304
+Cada año tiene sus unidades con preguntas,
+
+13
+00:00:43,304 --> 00:00:45,060
+y juegos como Huaraca,
+
+14
+00:00:45,060 --> 00:00:47,056
+que veremos más adelante.
+
+15
+00:00:48,256 --> 00:00:49,645
+Antes de empezar,
+
+16
+00:00:49,645 --> 00:00:54,304
+escribe su nombre y elige los temas que quiere practicar.
+
+17
+00:00:55,504 --> 00:00:59,942
+Cada pregunta tiene un tiempo límite con cuenta regresiva.
+
+18
+00:00:59,942 --> 00:01:03,309
+Las fórmulas se muestran con sus subíndices,
+
+19
+00:01:03,309 --> 00:01:04,840
+como en el cuaderno.
+
+20
+00:01:06,040 --> 00:01:08,812
+También hay carreras de cien metros:
+
+21
+00:01:08,812 --> 00:01:11,507
+el alumno elige cuántos corredores,
+
+22
+00:01:11,507 --> 00:01:15,280
+y puede jugar solo o en línea con sus compañeros.
+
+23
+00:01:16,480 --> 00:01:18,520
+Mientras responde bien,
+
+24
+00:01:18,520 --> 00:01:20,205
+su corredor avanza.
+
+25
+00:01:20,205 --> 00:01:22,334
+Hay carreras de química,
+
+26
+00:01:22,334 --> 00:01:23,132
+biología,
+
+27
+00:01:23,132 --> 00:01:25,528
+programación y prehistoria.
+
+28
+00:01:26,728 --> 00:01:29,376
+Huaraca es un juego de estrategia:
+
+29
+00:01:29,376 --> 00:01:33,114
+una campaña por cinco culturas del Perú antiguo,
+
+30
+00:01:33,114 --> 00:01:35,295
+desde Caral hasta los incas.
+
+31
+00:01:35,295 --> 00:01:38,800
+Cada fase se desbloquea al ganar la anterior.
+
+32
+00:01:40,000 --> 00:01:42,880
+El alumno elige el ángulo y la fuerza,
+
+33
+00:01:42,880 --> 00:01:44,093
+cuida el viento,
+
+34
+00:01:44,093 --> 00:01:47,580
+y si responde bien la pregunta de una burbuja,
+
+35
+00:01:47,580 --> 00:01:49,096
+hace triple de daño.
+
+36
+00:01:50,296 --> 00:01:51,304
+Por dentro:
+
+37
+00:01:51,304 --> 00:01:53,138
+está hecho con HTML,
+
+38
+00:01:53,138 --> 00:01:54,697
+CSS y JavaScript,
+
+39
+00:01:54,697 --> 00:01:56,072
+sin frameworks.
+
+40
+00:01:56,072 --> 00:01:59,281
+El login y las notas usan Supabase.
+
+41
+00:01:59,281 --> 00:02:05,607
+El multijugador en tiempo real funciona con Colyseus y Node punto js.
+
+42
+00:02:05,607 --> 00:02:08,358
+Se publica en Vercel y Render,
+
+43
+00:02:08,358 --> 00:02:13,768
+y los bancos de preguntas se generan con scripts de Python.
+
+44
+00:02:14,968 --> 00:02:17,656
+Puedes probar el portal en línea,
+
+45
+00:02:17,656 --> 00:02:20,588
+en la dirección que ves en pantalla.
+
+46
+00:02:20,588 --> 00:02:23,032
+Gracias por ver este proyecto.

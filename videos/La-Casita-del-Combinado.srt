@@ -1,0 +1,251 @@
+1
+00:00:00,400 --> 00:00:00,787
+Hola,
+
+2
+00:00:00,787 --> 00:00:02,494
+soy Jonathan Parrales,
+
+3
+00:00:02,494 --> 00:00:05,365
+estudiante de Ingeniería de Sistemas.
+
+4
+00:00:05,365 --> 00:00:08,158
+Te presento La Casita del Combinado:
+
+5
+00:00:08,158 --> 00:00:13,666
+un sistema de pedidos por código QR que desarrollé para un restaurante,
+
+6
+00:00:13,666 --> 00:00:17,080
+con una página web y una aplicación Android.
+
+7
+00:00:18,279 --> 00:00:19,164
+El problema:
+
+8
+00:00:19,164 --> 00:00:24,548
+los pedidos en papel se pierden o se confunden entre la mesa y la cocina.
+
+9
+00:00:24,548 --> 00:00:27,276
+El sistema conecta a cuatro personas:
+
+10
+00:00:27,276 --> 00:00:29,710
+el cliente pide desde su celular,
+
+11
+00:00:29,710 --> 00:00:32,512
+el mesero recibe la alerta y confirma,
+
+12
+00:00:32,512 --> 00:00:34,872
+la cocina ve el pedido en orden,
+
+13
+00:00:34,872 --> 00:00:38,560
+y el administrador controla la carta y las ventas.
+
+14
+00:00:39,760 --> 00:00:42,535
+Cada mesa tiene su código QR.
+
+15
+00:00:42,535 --> 00:00:45,981
+El cliente lo escanea con la cámara,
+
+16
+00:00:45,981 --> 00:00:47,703
+sin instalar nada.
+
+17
+00:00:48,904 --> 00:00:50,751
+Ve la carta del día,
+
+18
+00:00:50,751 --> 00:00:53,152
+organizada por categorías,
+
+19
+00:00:53,152 --> 00:00:54,999
+con precios y fotos.
+
+20
+00:00:56,199 --> 00:00:58,846
+Cada plato puede tener tamaños,
+
+21
+00:00:58,846 --> 00:01:00,639
+presas y adicionales,
+
+22
+00:01:00,639 --> 00:01:02,943
+y el total se calcula solo.
+
+23
+00:01:04,144 --> 00:01:06,035
+Puede pedir a su gusto:
+
+24
+00:01:06,035 --> 00:01:07,022
+sin cebolla,
+
+25
+00:01:07,022 --> 00:01:08,585
+o las papas aparte,
+
+26
+00:01:08,585 --> 00:01:11,464
+para que la cocina no se equivoque.
+
+27
+00:01:12,664 --> 00:01:14,479
+Revisa su pedido y,
+
+28
+00:01:14,479 --> 00:01:15,721
+con un toque,
+
+29
+00:01:15,721 --> 00:01:17,728
+avisa que está listo.
+
+30
+00:01:18,928 --> 00:01:21,298
+El mesero usa una app Android.
+
+31
+00:01:21,298 --> 00:01:22,957
+Cuando una mesa pide,
+
+32
+00:01:22,957 --> 00:01:26,196
+recibe una notificación push al instante,
+
+33
+00:01:26,196 --> 00:01:32,200
+y con un toque toma el pedido para que no vayan dos meseros a la misma mesa.
+
+34
+00:01:33,400 --> 00:01:36,083
+Revisa el pedido con el cliente,
+
+35
+00:01:36,083 --> 00:01:38,179
+lo corrige si hace falta,
+
+36
+00:01:38,179 --> 00:01:39,856
+y lo envía a cocina.
+
+37
+00:01:41,056 --> 00:01:44,744
+La cocina ve cada pedido claro y en orden:
+
+38
+00:01:44,744 --> 00:01:45,447
+la mesa,
+
+39
+00:01:45,447 --> 00:01:46,237
+la presa,
+
+40
+00:01:46,237 --> 00:01:48,258
+lo que va sin o aparte,
+
+41
+00:01:48,258 --> 00:01:49,312
+y las notas.
+
+42
+00:01:50,512 --> 00:01:52,461
+Cuando el pedido sale,
+
+43
+00:01:52,461 --> 00:01:55,120
+lo desliza y queda despachado.
+
+44
+00:01:56,320 --> 00:02:00,856
+El administrador prende o apaga un plato en un segundo.
+
+45
+00:02:02,056 --> 00:02:05,372
+Y consulta cuánto se vendió por día,
+
+46
+00:02:05,372 --> 00:02:06,570
+semana o mes,
+
+47
+00:02:06,570 --> 00:02:08,044
+y por categoría.
+
+48
+00:02:08,044 --> 00:02:10,624
+Estas cifras son de ejemplo.
+
+49
+00:02:11,824 --> 00:02:15,247
+Cada persona tiene su usuario y su rol:
+
+50
+00:02:15,247 --> 00:02:16,563
+administración,
+
+51
+00:02:16,563 --> 00:02:17,968
+mesero o cocina.
+
+52
+00:02:19,168 --> 00:02:20,116
+Por dentro:
+
+53
+00:02:20,116 --> 00:02:22,532
+la web está hecha con React,
+
+54
+00:02:22,532 --> 00:02:24,085
+TypeScript y Vite.
+
+55
+00:02:24,085 --> 00:02:26,587
+La app Android usa Capacitor.
+
+56
+00:02:26,587 --> 00:02:29,002
+Los datos viven en Supabase,
+
+57
+00:02:29,002 --> 00:02:30,296
+con PostgreSQL,
+
+58
+00:02:30,296 --> 00:02:33,661
+tiempo real y funciones en el servidor.
+
+59
+00:02:33,661 --> 00:02:36,508
+Las notificaciones usan Firebase,
+
+60
+00:02:36,508 --> 00:02:41,512
+y las pruebas y respaldos corren solos con GitHub Actions.
+
+61
+00:02:42,712 --> 00:02:45,305
+Puedes probar la carta en línea,
+
+62
+00:02:45,305 --> 00:02:48,224
+en la dirección que ves en pantalla.
+
+63
+00:02:48,224 --> 00:02:50,656
+Gracias por ver este proyecto.
