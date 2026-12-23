@@ -30,11 +30,11 @@ Soy estudiante de Ingeniería de Sistemas y, además, docente de química. Apren
   <a href="https://la-casita-del-combinado.vercel.app"><b>🌐 Abrir la demo en línea</b></a>
 </p>
 
-Sistema para un restaurante: el cliente escanea el QR de su mesa y pide desde su celular; el mesero recibe una alerta, confirma y lo envía a cocina; la cocina ve los pedidos en orden; y el administrador controla la carta y revisa las ventas.
+Sistema desarrollado para un restaurante en operación: el cliente escanea el QR de su mesa y pide desde su celular; el mesero recibe una alerta, confirma y lo envía a cocina; la cocina ve los pedidos en orden; y el administrador controla la carta y revisa las ventas.
 
 ![Pantallas de La Casita del Combinado](assets/casita-banner.png)
 
-<sub>Capturas con datos de ejemplo.</sub>
+<sub>Capturas con datos de ejemplo, para proteger la información del negocio.</sub>
 
 **Qué hace**
 
@@ -68,7 +68,7 @@ Sistema para un restaurante: el cliente escanea el QR de su mesa y pide desde su
   <a href="https://juegos-quimica.vercel.app"><b>🌐 Abrir el portal en línea</b></a>
 </p>
 
-Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a 5.º año: quizzes cronometrados, carreras de preguntas, batallas multijugador y una campaña de estrategia por cinco culturas del Perú antiguo.
+Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a 5.º año: quizzes cronometrados, carreras de preguntas, batallas multijugador y una campaña de estrategia por cinco culturas del Perú antiguo. **Lo usé con mis alumnos de secundaria y las notas registradas tuvieron validez académica.**
 
 ![Pantallas de Juegos de Química](assets/portal-banner.png)
 
