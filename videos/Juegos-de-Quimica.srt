@@ -23,161 +23,269 @@ un portal web que creé para que mis alumnos de secundaria practiquen jugando,
 de primero a quinto año.
 
 7
-00:00:18,112 --> 00:00:21,008
+00:00:18,112 --> 00:00:21,075
 El portal reúne juegos para cada grado,
 
 8
-00:00:21,008 --> 00:00:23,830
+00:00:21,075 --> 00:00:23,962
 con preguntas cronometradas y puntaje.
 
 9
-00:00:23,830 --> 00:00:27,395
-Tiene carreras y batallas multijugador en línea,
+00:00:23,962 --> 00:00:25,102
+Tiene carreras,
 
 10
-00:00:27,395 --> 00:00:33,040
-y un registro de notas para que el profesor revise el avance de sus alumnos.
+00:00:25,102 --> 00:00:27,989
+el juego Huaraca y batallas de torres,
 
 11
-00:00:34,240 --> 00:00:38,752
-El alumno entra al portal y elige su año de secundaria.
+00:00:27,989 --> 00:00:29,281
+solos o en línea,
 
 12
-00:00:39,952 --> 00:00:43,304
-Cada año tiene sus unidades con preguntas,
+00:00:29,281 --> 00:00:35,056
+y un registro de notas para que el profesor revise el avance de sus alumnos.
 
 13
-00:00:43,304 --> 00:00:45,060
-y juegos como Huaraca,
+00:00:36,255 --> 00:00:40,767
+El alumno entra al portal y elige su año de secundaria.
 
 14
-00:00:45,060 --> 00:00:47,056
-que veremos más adelante.
+00:00:41,968 --> 00:00:45,320
+Cada año tiene sus unidades con preguntas,
 
 15
-00:00:48,256 --> 00:00:49,645
-Antes de empezar,
+00:00:45,320 --> 00:00:47,076
+y juegos como Huaraca,
 
 16
-00:00:49,645 --> 00:00:54,304
-escribe su nombre y elige los temas que quiere practicar.
+00:00:47,076 --> 00:00:49,072
+que veremos más adelante.
 
 17
-00:00:55,504 --> 00:00:59,942
-Cada pregunta tiene un tiempo límite con cuenta regresiva.
+00:00:50,272 --> 00:00:51,661
+Antes de empezar,
 
 18
-00:00:59,942 --> 00:01:03,309
-Las fórmulas se muestran con sus subíndices,
+00:00:51,661 --> 00:00:56,320
+escribe su nombre y elige los temas que quiere practicar.
 
 19
-00:01:03,309 --> 00:01:04,840
-como en el cuaderno.
+00:00:57,519 --> 00:01:01,958
+Cada pregunta tiene un tiempo límite con cuenta regresiva.
 
 20
-00:01:06,040 --> 00:01:08,812
-También hay carreras de cien metros:
+00:01:01,958 --> 00:01:05,325
+Las fórmulas se muestran con sus subíndices,
 
 21
-00:01:08,812 --> 00:01:11,507
-el alumno elige cuántos corredores,
+00:01:05,325 --> 00:01:06,856
+como en el cuaderno.
 
 22
-00:01:11,507 --> 00:01:15,280
-y puede jugar solo o en línea con sus compañeros.
+00:01:08,056 --> 00:01:10,828
+También hay carreras de cien metros:
 
 23
-00:01:16,480 --> 00:01:18,520
-Mientras responde bien,
+00:01:10,828 --> 00:01:13,523
+el alumno elige cuántos corredores,
 
 24
-00:01:18,520 --> 00:01:20,205
-su corredor avanza.
+00:01:13,523 --> 00:01:17,296
+y puede jugar solo o en línea con sus compañeros.
 
 25
-00:01:20,205 --> 00:01:22,334
-Hay carreras de química,
+00:01:18,496 --> 00:01:20,536
+Mientras responde bien,
 
 26
-00:01:22,334 --> 00:01:23,132
-biología,
+00:01:20,536 --> 00:01:22,221
+su corredor avanza.
 
 27
-00:01:23,132 --> 00:01:25,528
-programación y prehistoria.
+00:01:22,221 --> 00:01:24,350
+Hay carreras de química,
 
 28
-00:01:26,728 --> 00:01:29,376
-Huaraca es un juego de estrategia:
+00:01:24,350 --> 00:01:25,148
+biología,
 
 29
-00:01:29,376 --> 00:01:33,114
-una campaña por cinco culturas del Perú antiguo,
+00:01:25,148 --> 00:01:27,544
+programación y prehistoria.
 
 30
-00:01:33,114 --> 00:01:35,295
-desde Caral hasta los incas.
+00:01:28,744 --> 00:01:31,392
+Huaraca es un juego de estrategia:
 
 31
-00:01:35,295 --> 00:01:38,800
-Cada fase se desbloquea al ganar la anterior.
+00:01:31,392 --> 00:01:35,130
+una campaña por cinco culturas del Perú antiguo,
 
 32
-00:01:40,000 --> 00:01:42,880
-El alumno elige el ángulo y la fuerza,
+00:01:35,130 --> 00:01:37,311
+desde Caral hasta los incas.
 
 33
-00:01:42,880 --> 00:01:44,093
-cuida el viento,
+00:01:37,311 --> 00:01:40,816
+Cada fase se desbloquea al ganar la anterior.
 
 34
-00:01:44,093 --> 00:01:47,580
-y si responde bien la pregunta de una burbuja,
+00:01:42,016 --> 00:01:44,896
+El alumno elige el ángulo y la fuerza,
 
 35
-00:01:47,580 --> 00:01:49,096
-hace triple de daño.
+00:01:44,896 --> 00:01:46,109
+cuida el viento,
 
 36
-00:01:50,296 --> 00:01:51,304
-Por dentro:
+00:01:46,109 --> 00:01:49,596
+y si responde bien la pregunta de una burbuja,
 
 37
-00:01:51,304 --> 00:01:53,138
-está hecho con HTML,
+00:01:49,596 --> 00:01:51,112
+hace triple de daño.
 
 38
-00:01:53,138 --> 00:01:54,697
-CSS y JavaScript,
+00:01:52,312 --> 00:01:54,550
+Además hay juegos de batalla:
 
 39
-00:01:54,697 --> 00:01:56,072
-sin frameworks.
+00:01:54,550 --> 00:01:57,328
+una batalla de torres por preguntas,
 
 40
-00:01:56,072 --> 00:01:59,281
-El login y las notas usan Supabase.
+00:01:57,328 --> 00:01:58,795
+en cuatro materias.
 
 41
-00:01:59,281 --> 00:02:05,607
-El multijugador en tiempo real funciona con Colyseus y Node punto js.
+00:01:58,795 --> 00:02:03,734
+El alumno elige su gato guerrero y juega solo contra la máquina,
 
 42
-00:02:05,607 --> 00:02:08,358
-Se publica en Vercel y Render,
+00:02:03,734 --> 00:02:05,896
+o con otro jugador en línea.
 
 43
-00:02:08,358 --> 00:02:13,768
-y los bancos de preguntas se generan con scripts de Python.
+00:02:07,096 --> 00:02:10,596
+Cada ronda trae cuatro preguntas con tiempo.
 
 44
-00:02:14,968 --> 00:02:17,656
-Puedes probar el portal en línea,
+00:02:10,596 --> 00:02:14,812
+Responder rápido y bien da más poder a tus guerreros:
 
 45
-00:02:17,656 --> 00:02:20,588
-en la dirección que ves en pantalla.
+00:02:14,812 --> 00:02:16,960
+dos atacan y dos defienden.
 
 46
-00:02:20,588 --> 00:02:23,032
+00:02:18,160 --> 00:02:22,700
+Luego el alumno coloca sus guerreros en las tres torres.
+
+47
+00:02:22,700 --> 00:02:27,160
+Un atacante golpea la torre del mismo número del rival,
+
+48
+00:02:27,160 --> 00:02:29,592
+y un defensor protege la suya.
+
+49
+00:02:29,592 --> 00:02:32,512
+Hay que pensar dónde poner cada uno.
+
+50
+00:02:33,712 --> 00:02:37,040
+Y se resuelve la batalla con animaciones,
+
+51
+00:02:37,040 --> 00:02:38,339
+ronda por ronda,
+
+52
+00:02:38,339 --> 00:02:40,288
+hasta que una torre cae.
+
+53
+00:02:41,488 --> 00:02:44,036
+Al final se muestra el resultado,
+
+54
+00:02:44,036 --> 00:02:47,512
+y se puede jugar otra vez o volver al portal.
+
+55
+00:02:48,712 --> 00:02:53,109
+En la batalla de prehistoria las preguntas usan imágenes:
+
+56
+00:02:53,109 --> 00:02:55,578
+hay que reconocer al dinosaurio.
+
+57
+00:02:55,578 --> 00:02:57,661
+En programación y biología,
+
+58
+00:02:57,661 --> 00:02:59,050
+los temas cambian,
+
+59
+00:02:59,050 --> 00:03:01,288
+pero la mecánica es la misma.
+
+60
+00:03:02,488 --> 00:03:04,387
+Y para jugar en línea,
+
+61
+00:03:04,387 --> 00:03:09,568
+un jugador crea una sala y su compañero entra con el código.
+
+62
+00:03:09,568 --> 00:03:11,296
+Todo en tiempo real.
+
+63
+00:03:12,496 --> 00:03:13,504
+Por dentro:
+
+64
+00:03:13,504 --> 00:03:15,338
+está hecho con HTML,
+
+65
+00:03:15,338 --> 00:03:16,897
+CSS y JavaScript,
+
+66
+00:03:16,897 --> 00:03:18,272
+sin frameworks.
+
+67
+00:03:18,272 --> 00:03:21,481
+El login y las notas usan Supabase.
+
+68
+00:03:21,481 --> 00:03:27,807
+El multijugador en tiempo real funciona con Colyseus y Node punto js.
+
+69
+00:03:27,807 --> 00:03:30,558
+Se publica en Vercel y Render,
+
+70
+00:03:30,558 --> 00:03:35,968
+y los bancos de preguntas se generan con scripts de Python.
+
+71
+00:03:37,168 --> 00:03:39,856
+Puedes probar el portal en línea,
+
+72
+00:03:39,856 --> 00:03:42,788
+en la dirección que ves en pantalla.
+
+73
+00:03:42,788 --> 00:03:45,232
 Gracias por ver este proyecto.

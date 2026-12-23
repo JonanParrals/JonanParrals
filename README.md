@@ -63,7 +63,7 @@ Sistema para un restaurante: el cliente escanea el QR de su mesa y pide desde su
 <a href="videos/Juegos-de-Quimica.mp4"><img src="assets/portal-preview.gif" alt="Vista previa del video de Juegos de Química" width="100%"></a>
 
 <p align="center">
-  <a href="videos/Juegos-de-Quimica.mp4"><b>▶️ Ver el video (2:23)</b></a>
+  <a href="videos/Juegos-de-Quimica.mp4"><b>▶️ Ver el video (3:46)</b></a>
   &nbsp;·&nbsp;
   <a href="https://juegos-quimica.vercel.app"><b>🌐 Abrir el portal en línea</b></a>
 </p>
