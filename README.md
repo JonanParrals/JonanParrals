@@ -16,7 +16,7 @@ Desarrollo web y aplicaciones Android · Python, Kotlin, TypeScript
 
 Soy estudiante de Ingeniería de Sistemas y, además, docente de química. Aprendí a programar resolviendo problemas reales: un restaurante que necesitaba ordenar sus pedidos y un salón de clases que necesitaba practicar de forma más entretenida. Estos son algunos de mis proyectos.
 
-> 🎬 Los tres proyectos tienen un **video de presentación** (en español, con voz y subtítulos). La Casita del Combinado y Juegos de Química tienen además una **demo que puedes abrir ahora mismo**; de Ruta Técnica puedes ver **el código completo**.
+> 🎬 Los tres proyectos tienen un **video de presentación** (en español, con voz y subtítulos) y una **demo que puedes abrir ahora mismo**. De Ruta Técnica puedes ver además **el código completo**.
 
 ---
 
@@ -100,6 +100,8 @@ Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a
 
 <p align="center">
   <a href="videos/Ruta-Tecnica.mp4"><b>▶️ Ver el video (2:20)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ruta-tecnica.vercel.app"><b>🌐 Probar el panel (sin contraseña)</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/jonathanparralesbringas/ruta-tecnica"><b>💻 Ver el código</b></a>
   &nbsp;·&nbsp;
