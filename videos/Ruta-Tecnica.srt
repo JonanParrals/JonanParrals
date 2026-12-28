@@ -1,0 +1,131 @@
+1
+00:00:00,449 --> 00:00:04,676
+Muchas empresas de servicio técnico todavía reparten el trabajo en papel o por
+
+2
+00:00:04,676 --> 00:00:05,163
+WhatsApp.
+
+3
+00:00:05,113 --> 00:00:09,410
+Ruta Técnica lo ordena con dos herramientas: un panel web para quien coordina,
+
+4
+00:00:09,410 --> 00:00:11,724
+y una app Android para quien sale a campo.
+
+5
+00:00:13,489 --> 00:00:16,652
+La supervisora entra al panel y crea una orden.
+
+6
+00:00:16,602 --> 00:00:21,255
+Elige el cliente, el sitio y el tipo de servicio; se la asigna a Carlos, la
+
+7
+00:00:21,255 --> 00:00:23,923
+marca como urgente y deja las indicaciones.
+
+8
+00:00:23,923 --> 00:00:27,518
+Al guardarla, la orden ya aparece asignada en la lista.
+
+9
+00:00:30,970 --> 00:00:34,361
+Carlos entra a la app y ve su día, ordenado por hora.
+
+10
+00:00:34,311 --> 00:00:38,977
+Abre la orden, avisa que va en camino y, al llegar, inicia el trabajo.
+
+11
+00:00:38,977 --> 00:00:42,255
+La app lee la ubicación solo al llegar y al terminar.
+
+12
+00:00:45,370 --> 00:00:49,878
+En el sitio completa el checklist, toma la foto de antes y anota los materiales
+
+13
+00:00:49,878 --> 00:00:50,335
+que usó.
+
+14
+00:00:50,285 --> 00:00:52,798
+Todo queda dentro de la misma orden.
+
+15
+00:00:52,798 --> 00:00:57,813
+Y los pasos obligatorios no se pueden saltar: sin ellos, la orden no se cierra.
+
+16
+00:00:59,250 --> 00:01:02,915
+Y ahora, lo más importante: se queda sin señal.
+
+17
+00:01:02,865 --> 00:01:07,148
+El indicador cambia a Sin conexión, pero Carlos sigue trabajando igual.
+
+18
+00:01:07,148 --> 00:01:10,535
+La foto de después y las notas se guardan en el teléfono.
+
+19
+00:01:11,690 --> 00:01:16,207
+La clienta firma con el dedo en la pantalla, y la firma también queda guardada.
+
+20
+00:01:17,850 --> 00:01:20,477
+Carlos termina la orden sin internet.
+
+21
+00:01:20,427 --> 00:01:24,393
+Al tocar el indicador, ve la lista de todo lo que falta enviar.
+
+22
+00:01:26,530 --> 00:01:31,200
+Cuando vuelve la señal, los cambios se envían solos, en orden y sin duplicarse.
+
+23
+00:01:33,530 --> 00:01:38,311
+En el panel, cada orden terminada muestra lo que pasó en campo: los incidentes,
+
+24
+00:01:38,311 --> 00:01:40,429
+el checklist, las fotos y la firma.
+
+25
+00:01:40,379 --> 00:01:44,728
+El historial avisa, incluso, si el técnico estaba lejos del sitio.
+
+26
+00:01:44,728 --> 00:01:47,426
+Así no hace falta llamar para preguntar.
+
+27
+00:01:49,370 --> 00:01:53,668
+Y con un clic se descarga el informe en PDF, listo para el cliente.
+
+28
+00:01:54,810 --> 00:01:59,032
+El tablero resume cuántas órdenes se completaron, si se cumplió la fecha y
+
+29
+00:01:59,032 --> 00:02:00,572
+cuánto tarda cada atención.
+
+30
+00:02:01,690 --> 00:02:04,721
+Y el mapa muestra dónde están las órdenes del día.
+
+31
+00:02:05,850 --> 00:02:10,748
+Está hecho con Kotlin y Jetpack Compose, React, TypeScript y Supabase, y tiene
+
+32
+00:02:10,748 --> 00:02:12,694
+cientos de pruebas automáticas.
+
+33
+00:02:12,644 --> 00:02:16,742
+La app se puede descargar, y el código completo está en GitHub.
