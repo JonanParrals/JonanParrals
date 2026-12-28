@@ -14,9 +14,9 @@ Desarrollo web y aplicaciones Android · Python, Kotlin, TypeScript
 
 ## 👋 Hola
 
-Soy estudiante de Ingeniería de Sistemas y, además, docente de química. Aprendí a programar resolviendo problemas reales: un restaurante que necesitaba ordenar sus pedidos y un salón de clases que necesitaba practicar de forma más entretenida. Estos son dos de esos proyectos, **funcionando en línea**.
+Soy estudiante de Ingeniería de Sistemas y, además, docente de química. Aprendí a programar resolviendo problemas reales: un restaurante que necesitaba ordenar sus pedidos y un salón de clases que necesitaba practicar de forma más entretenida. Estos son algunos de mis proyectos.
 
-> 🎬 Cada proyecto tiene un **video de presentación** (en español, con voz y subtítulos) y una **demo que puedes abrir ahora mismo**.
+> 🎬 La Casita del Combinado y Juegos de Química tienen un **video de presentación** (en español, con voz y subtítulos) y una **demo que puedes abrir ahora mismo**. De Ruta Técnica puedes ver **el código completo**.
 
 ---
 
@@ -94,6 +94,40 @@ Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a
 
 ---
 
+## 🧭 Ruta Técnica · Órdenes de servicio en campo
+
+<p align="center">
+  <a href="https://github.com/jonathanparralesbringas/ruta-tecnica"><b>💻 Ver el código</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jonathanparralesbringas/ruta-tecnica/releases/tag/v1.0.0"><b>📱 Descargar la app (APK 1.0)</b></a>
+</p>
+
+Sistema para empresas que envían técnicos a domicilio (internet, mantenimiento, aire acondicionado). El supervisor programa y asigna órdenes desde un panel web; el técnico las ejecuta desde una app Android nativa con checklist, fotos, ubicación y firma del cliente, **incluso sin internet**.
+
+![Panel de Ruta Técnica](assets/ruta-tecnica-panel.png)
+
+<sub>Proyecto propio, hecho como si fuera para una empresa. Todos los datos son ficticios.</sub>
+
+**Qué hace**
+
+- 📴 **Trabajo sin conexión**: el técnico completa la orden sin señal y todo se envía solo al volver, sin duplicar nada.
+- 🔐 **Permisos en la base de datos**: cada técnico ve solo sus órdenes y cada empresa solo sus datos, comprobado con pruebas automáticas.
+- ✍️ **Evidencias completas**: checklist obligatorio, fotos, ubicación de llegada y firma en pantalla.
+- 📊 **Panel del supervisor**: tablero, mapa del día, PDF por orden, exportación a Excel e historial por cliente.
+- 🧪 **Más de 550 pruebas automáticas** y un APK firmado que se publica solo con GitHub Actions; trabajo organizado en 11 sprints.
+
+**Tecnologías**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
+---
+
 ## 🛠️ Lo que sé usar
 
 | Área | Tecnologías |
@@ -110,6 +144,6 @@ Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a
 
 ¿Buscas practicantes o juniors en sistemas? Escríbeme a **[jonathan.parrales.bringas@gmail.com](mailto:jonathan.parrales.bringas@gmail.com)**.
 
-El código fuente de estos proyectos es privado; con gusto lo explico y lo muestro en una entrevista.
+El código de Ruta Técnica es público. El de La Casita del Combinado y Juegos de Química es privado; con gusto lo explico y lo muestro en una entrevista.
 
 <sub>© 2026 Jonathan Parrales Bringas. Todos los derechos reservados: no se autoriza copiar, reutilizar ni redistribuir las imágenes, videos ni el diseño de estos proyectos.</sub>
