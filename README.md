@@ -105,7 +105,7 @@ Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a
   &nbsp;·&nbsp;
   <a href="https://github.com/jonathanparralesbringas/ruta-tecnica"><b>💻 Ver el código</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/jonathanparralesbringas/ruta-tecnica/releases/tag/v1.0.0"><b>📱 Descargar la app (APK 1.0)</b></a>
+  <a href="https://github.com/jonathanparralesbringas/ruta-tecnica/releases/latest"><b>📱 Descargar la app (APK)</b></a>
 </p>
 
 Sistema para empresas que envían técnicos a domicilio (internet, mantenimiento, aire acondicionado). El supervisor programa y asigna órdenes desde un panel web; el técnico las ejecuta desde una app Android nativa con checklist, fotos, ubicación y firma del cliente, **incluso sin internet**.
