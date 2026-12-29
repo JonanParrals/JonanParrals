@@ -38,11 +38,11 @@ Sistema desarrollado para un restaurante en operación: el cliente escanea el QR
 
 **Qué hace**
 
-- 📱 **Carta digital por QR**, sin instalar nada: tamaños, presas, adicionales y notas como «sin cebolla» o «papas aparte».
-- 🔔 **App Android para meseros y cocina** con notificaciones push y datos en tiempo real.
-- 🧾 **Cuentas y cobro**: el total de la mesa se calcula solo; los pedidos nuevos se suman a la misma cuenta.
-- 📊 **Panel de administración**: carta, presas del día, mesas y QR, personal con roles y reporte de ventas.
-- 🧪 **Pruebas y respaldos automáticos** con GitHub Actions; trabajo organizado en 12 sprints con documentación y manual de usuario.
+- **Carta digital por QR**, sin instalar nada: tamaños, presas, adicionales y notas como «sin cebolla» o «papas aparte».
+- **App Android para meseros y cocina** con notificaciones push y datos en tiempo real.
+- **Cuentas y cobro**: el total de la mesa se calcula solo; los pedidos nuevos se suman a la misma cuenta.
+- **Panel de administración**: carta, presas del día, mesas y QR, personal con roles y reporte de ventas.
+- **Pruebas y respaldos automáticos** con GitHub Actions; trabajo organizado en 12 sprints con documentación y manual de usuario.
 
 **Tecnologías**
 
@@ -74,11 +74,11 @@ Portal web para que alumnos de secundaria practiquen química jugando, de 1.º a
 
 **Qué hace**
 
-- 🎓 **Juegos por grado y por unidad**, con preguntas cronometradas, cuenta regresiva y puntaje.
-- 🏁 **Carreras de preguntas** de química, biología, programación y prehistoria, solo o **en línea y en tiempo real**.
-- 🏹 **Huaraca**: juego de estrategia con física de tiro (ángulo, fuerza y viento) donde acertar una pregunta triplica el daño.
-- 📋 **Registro de notas** para que el profesor revise el avance de sus alumnos.
-- 🧮 **Bancos de preguntas generados con scripts en Python**, con fórmulas dibujadas con subíndices.
+- **Juegos por grado y por unidad**, con preguntas cronometradas, cuenta regresiva y puntaje.
+- **Carreras de preguntas** de química, biología, programación y prehistoria, solo o **en línea y en tiempo real**.
+- **Huaraca**: juego de estrategia con física de tiro (ángulo, fuerza y viento) donde acertar una pregunta triplica el daño.
+- **Registro de notas** para que el profesor revise el avance de sus alumnos.
+- **Bancos de preguntas generados con scripts en Python**, con fórmulas dibujadas con subíndices.
 
 **Tecnologías**
 
@@ -116,11 +116,11 @@ Sistema para empresas que envían técnicos a domicilio (internet, mantenimiento
 
 **Qué hace**
 
-- 📴 **Trabajo sin conexión**: el técnico completa la orden sin señal y todo se envía solo al volver, sin duplicar nada.
-- 🔐 **Permisos en la base de datos**: cada técnico ve solo sus órdenes y cada empresa solo sus datos, comprobado con pruebas automáticas.
-- ✍️ **Evidencias completas**: checklist obligatorio, fotos, ubicación de llegada y firma en pantalla.
-- 📊 **Panel del supervisor**: tablero, mapa del día, PDF por orden, exportación a Excel e historial por cliente.
-- 🧪 **Más de 550 pruebas automáticas** y un APK firmado que se publica solo con GitHub Actions; trabajo organizado en 11 sprints.
+- **Trabajo sin conexión**: el técnico completa la orden sin señal y todo se envía solo al volver, sin duplicar nada.
+- **Permisos en la base de datos**: cada técnico ve solo sus órdenes y cada empresa solo sus datos, comprobado con pruebas automáticas.
+- **Evidencias completas**: checklist obligatorio, fotos, ubicación de llegada y firma en pantalla.
+- **Panel del supervisor**: tablero, mapa del día, PDF por orden, exportación a Excel e historial por cliente.
+- **Más de 550 pruebas automáticas** y un APK firmado que se publica solo con GitHub Actions; trabajo organizado en 11 sprints.
 
 **Tecnologías**
 
@@ -154,11 +154,11 @@ Predice cuánto se venderá de cada producto en las próximas 4 semanas y sugier
 
 **Qué hace**
 
-- 🛒 **Compra sugerida** para 1.601 productos, con alertas de los que se agotarían antes de recibir un pedido.
-- 📐 **Margen de error comprobado**: promete contener el 80 % de los resultados y en la prueba final contuvo el 84,6 %.
-- 🔍 **Límites a la vista**: la página también muestra lo que falla, como que en la prueba final predijo un 13,6 % menos de lo vendido.
-- 📄 **Acepta otras ventas**: un comando revisa un archivo CSV, prueba los métodos con esos datos y entrega la lista de compra.
-- 🧪 **Más de 230 pruebas automáticas** con GitHub Actions; trabajo organizado en 6 sprints.
+- **Compra sugerida** para 1.601 productos, con alertas de los que se agotarían antes de recibir un pedido.
+- **Margen de error comprobado**: promete contener el 80 % de los resultados y en la prueba final contuvo el 84,6 %.
+- **Límites a la vista**: la página también muestra lo que falla, como que en la prueba final predijo un 13,6 % menos de lo vendido.
+- **Acepta otras ventas**: un comando revisa un archivo CSV, prueba los métodos con esos datos y entrega la lista de compra.
+- **Más de 230 pruebas automáticas** con GitHub Actions; trabajo organizado en 6 sprints.
 
 **Tecnologías**
 
