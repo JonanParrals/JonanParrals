@@ -1,0 +1,155 @@
+1
+00:00:00,449 --> 00:00:02,858
+¿Cuánto comprar de cada producto?
+
+2
+00:00:02,808 --> 00:00:05,944
+Si una tienda pide poco, pierde ventas.
+
+3
+00:00:05,944 --> 00:00:09,440
+Si pide de más, deja dinero parado en el almacén.
+
+4
+00:00:09,440 --> 00:00:11,675
+Previo predice las ventas de las próximas
+
+5
+00:00:11,675 --> 00:00:13,745
+cuatro semanas y sugiere cuánto pedir.
+
+6
+00:00:15,489 --> 00:00:18,132
+Son ventas reales de una tienda británica por
+
+7
+00:00:18,132 --> 00:00:20,892
+internet, con más de mil seiscientos productos.
+
+8
+00:00:20,842 --> 00:00:25,344
+Lo único simulado es el stock, porque los datos originales no lo traen.
+
+9
+00:00:25,344 --> 00:00:29,922
+Arriba aparece lo más urgente: lo que se agotaría antes de recibir un pedido.
+
+10
+00:00:29,922 --> 00:00:33,244
+También se puede filtrar por riesgo o buscar un producto.
+
+11
+00:00:34,370 --> 00:00:37,943
+En cada producto se ve la compra sugerida y sus cuentas: cuánto se
+
+12
+00:00:37,943 --> 00:00:41,192
+espera vender, qué margen se agrega y cuánto queda en stock.
+
+13
+00:00:42,290 --> 00:00:44,851
+Y se puede probar con otros números.
+
+14
+00:00:44,801 --> 00:00:47,511
+Al cambiar el stock, o al elegir un nivel más
+
+15
+00:00:47,511 --> 00:00:50,221
+seguro, la cantidad se recalcula al instante.
+
+16
+00:00:51,370 --> 00:00:54,237
+El gráfico muestra lo vendido y lo previsto.
+
+17
+00:00:54,187 --> 00:00:58,339
+La franja es el margen de error, porque ninguna predicción es exacta.
+
+18
+00:00:59,490 --> 00:01:03,548
+Como son datos históricos, se puede comprobar qué pasó después.
+
+19
+00:01:03,498 --> 00:01:06,222
+Aquí se previeron dos mil ochocientas treinta y tres
+
+20
+00:01:06,222 --> 00:01:09,104
+unidades, y se vendieron tres mil seiscientas ochenta y
+
+21
+00:01:09,104 --> 00:01:11,671
+tres: más de lo previsto, pero dentro del margen.
+
+22
+00:01:12,850 --> 00:01:14,755
+¿Y qué tan bien predice?
+
+23
+00:01:14,705 --> 00:01:17,660
+Las últimas ocho semanas se guardaron para una única
+
+24
+00:01:17,660 --> 00:01:19,819
+prueba, con las reglas escritas antes.
+
+25
+00:01:19,819 --> 00:01:23,851
+El modelo se desvió cuarenta y una unidades por cada cien vendidas.
+
+26
+00:01:23,851 --> 00:01:26,757
+La mejor regla simple, cuarenta y siete.
+
+27
+00:01:26,757 --> 00:01:29,205
+Es un trece por ciento menos de error.
+
+28
+00:01:30,369 --> 00:01:33,084
+La página también dice lo que no hace bien.
+
+29
+00:01:33,034 --> 00:01:36,293
+En esa prueba predijo casi catorce por ciento menos de lo que se
+
+30
+00:01:36,293 --> 00:01:39,044
+vendió, más que el límite de diez que se había fijado.
+
+31
+00:01:39,044 --> 00:01:41,863
+Y no anticipa los pedidos mayoristas.
+
+32
+00:01:43,009 --> 00:01:45,932
+Además, funciona con otras ventas.
+
+33
+00:01:45,882 --> 00:01:49,965
+Se guardan en un archivo CSV, y un comando revisa las filas, prueba
+
+34
+00:01:49,965 --> 00:01:53,377
+los métodos con esos datos y entrega la lista de compra.
+
+35
+00:01:53,377 --> 00:01:56,142
+Este ejemplo usa ventas inventadas.
+
+36
+00:01:57,329 --> 00:02:00,975
+Está hecho con Python, LightGBM, React y TypeScript, y
+
+37
+00:02:00,975 --> 00:02:03,945
+tiene más de doscientas pruebas automáticas.
+
+38
+00:02:03,895 --> 00:02:06,671
+La página se abre sin cuenta ni contraseña, y
+
+39
+00:02:06,671 --> 00:02:08,768
+el código completo está en GitHub.

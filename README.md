@@ -16,7 +16,7 @@ Desarrollo web y aplicaciones Android · Python, Kotlin, TypeScript
 
 Soy estudiante de Ingeniería de Sistemas y, además, docente de química. Aprendí a programar resolviendo problemas reales: un restaurante que necesitaba ordenar sus pedidos y un salón de clases que necesitaba practicar de forma más entretenida. Estos son algunos de mis proyectos.
 
-> 🎬 Los tres proyectos tienen un **video de presentación** (en español, con voz y subtítulos) y una **demo que puedes abrir ahora mismo**. De Ruta Técnica puedes ver además **el código completo**.
+> 🎬 Los cuatro proyectos tienen un **video de presentación** (en español, con voz y subtítulos) y una **demo que puedes abrir ahora mismo**. De Ruta Técnica y Previo puedes ver además **el código completo**.
 
 ---
 
@@ -134,6 +134,45 @@ Sistema para empresas que envían técnicos a domicilio (internet, mantenimiento
 
 ---
 
+## 📈 Previo · Predicción de ventas y compra sugerida
+
+<a href="videos/Previo.mp4"><img src="assets/previo-preview.gif" alt="Vista previa del video de Previo" width="100%"></a>
+
+<p align="center">
+  <a href="videos/Previo.mp4"><b>▶️ Ver el video (2:12)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://previo-compras.vercel.app"><b>🌐 Abrir la demo (sin contraseña)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jonathanparralesbringas/previo"><b>💻 Ver el código</b></a>
+</p>
+
+Predice cuánto se venderá de cada producto en las próximas 4 semanas y sugiere cuánto comprar. En una prueba final con datos reservados, **se equivocó un 13 % menos que la mejor regla simple** (41,1 % de error frente a 47,4 %).
+
+![Panel de Previo](assets/previo-panel.jpg)
+
+<sub>Proyecto propio con ventas reales y públicas de una tienda británica. El stock es simulado, porque los datos no lo traen. Datos: Chen, D. (2012), Online Retail II, UCI Machine Learning Repository (CC BY 4.0).</sub>
+
+**Qué hace**
+
+- 🛒 **Compra sugerida** para 1.601 productos, con alertas de los que se agotarían antes de recibir un pedido.
+- 📐 **Margen de error comprobado**: promete contener el 80 % de los resultados y en la prueba final contuvo el 84,6 %.
+- 🔍 **Límites a la vista**: la página también muestra lo que falla, como que en la prueba final predijo un 13,6 % menos de lo vendido.
+- 📄 **Acepta otras ventas**: un comando revisa un archivo CSV, prueba los métodos con esos datos y entrega la lista de compra.
+- 🧪 **Más de 230 pruebas automáticas** con GitHub Actions; trabajo organizado en 6 sprints.
+
+**Tecnologías**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-B35A12)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+---
+
 ## 🛠️ Lo que sé usar
 
 | Área | Tecnologías |
@@ -141,7 +180,8 @@ Sistema para empresas que envían técnicos a domicilio (internet, mantenimiento
 | Lenguajes | Python · Kotlin · Java · C# · C++ · TypeScript / JavaScript · SQL |
 | Web | React · Vite · HTML y CSS |
 | Móvil | Android Studio · Jetpack Compose · Capacitor |
-| Datos y nube | Supabase (PostgreSQL) · Firebase · Vercel · Render |
+| Datos y predicción | pandas · LightGBM |
+| Base de datos y nube | Supabase (PostgreSQL) · Firebase · Vercel · Render |
 | Herramientas | Git y GitHub · GitHub Actions · Node.js |
 
 ---
@@ -150,6 +190,6 @@ Sistema para empresas que envían técnicos a domicilio (internet, mantenimiento
 
 ¿Buscas practicantes o juniors en sistemas? Escríbeme a **[jonathan.parrales.bringas@gmail.com](mailto:jonathan.parrales.bringas@gmail.com)**.
 
-El código de Ruta Técnica es público. El de La Casita del Combinado y Juegos de Química es privado; con gusto lo explico y lo muestro en una entrevista.
+El código de Ruta Técnica y de Previo es público. El de La Casita del Combinado y Juegos de Química es privado; con gusto lo explico y lo muestro en una entrevista.
 
 <sub>© 2026 Jonathan Parrales Bringas. Todos los derechos reservados: no se autoriza copiar, reutilizar ni redistribuir las imágenes, videos ni el diseño de estos proyectos.</sub>
